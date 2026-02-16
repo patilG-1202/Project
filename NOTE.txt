@@ -1,0 +1,66 @@
+ react
+
+
+npx create-react-app frontend
+cd frontend
+npm install axios
+
+
+
+Run Frontend
+npm start
+
+
+
+
+how to start project steps
+
+
+PS G:\expense-tracker> cd backend
+PS G:\expense-tracker\backend> venv\Scripts\activate
+(venv) PS G:\expense-tracker\backend> python -m uvicorn main:app 
+--reload
+INFO:     Will watch for changes in these directories: ['G:\\expense-tracker\\backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C 
+to quit)
+INFO:     Started reloader process [12800] using StatReload      
+2026-02-15 14:03:20,051 INFO sqlalchemy.engine.Engine SELECT DATABASE()
+2026-02-15 14:03:20,052 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-15 14:03:20,055 INFO sqlalchemy.engine.Engine SELECT @@sql_mode
+2026-02-15 14:03:20,055 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-15 14:03:20,057 INFO sqlalchemy.engine.Engine SELECT @@lower_case_table_names
+2026-02-15 14:03:20,058 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-15 14:03:20,064 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-02-15 14:03:20,070 INFO sqlalchemy.engine.Engine DESCRIBE `expense_db`.`expenses`
+2026-02-15 14:03:20,071 INFO sqlalchemy.engine.Engine [raw sql] {}
+2026-02-15 14:03:20,089 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Started server process [9056]
+INFO:     127.0.0.1:56284 - "GET / HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9056]
+INFO:     Stopping reloader process [12800]
+(venv) PS G:\expense-tracker\backend> cd ..
+(venv) PS G:\expense-tracker> cd frontend
+(venv) PS G:\expense-tracker\frontend> npm start                 
+
+> expense-tracker-frontend@1.0.0 start
+> react-scripts start
+
+(node:2000) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, 
+use fs.constants.F_OK instead
+Compiled successfully!
+
+You can now view expense-tracker-frontend in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://10.194.2.194:3000
+
+Note that the development build is not optimized.        
+To create a production build, use npm run build.
+
+webpack compiled successfully
+
+
+
